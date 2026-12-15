@@ -133,10 +133,10 @@
 
                 <p>ปัจจุบัน อายุ 19 ปี เป็นนักศึกษาชั้นปีที่ 2 ปกติชอบเล่นเกมกับฟังเพลง </p>
                 <p>เกมที่ชอบ :
-                    <a href="https://store.steampowered.com/app/1451940/NEEDY_STREAMER_OVERLOAD/" class="a" target="_blank" rel="noopener noreferrer">NSO</a> ,
-                    <a href="https://store.steampowered.com/app/1262350/SIGNALIS/" class="a" target="_blank" rel="noopener noreferrer">SIGNALIS</a> ,
-                    <a href="https://store.steampowered.com/app/1574820/Until_Then/" class="a" target="_blank" rel="noopener noreferrer">Until Then</a>,
-                    <a href="https://store.steampowered.com/app/1422450/Deadlock/" class="a" target="_blank" rel="noopener noreferrer">Deadlock</a>
+                    <a href="https://store.steampowered.com/app/1451940/NEEDY_STREAMER_OVERLOAD/"  target="_blank" >NSO</a> ,
+                    <a href="https://store.steampowered.com/app/1262350/SIGNALIS/"  target="_blank" >SIGNALIS</a> ,
+                    <a href="https://store.steampowered.com/app/1574820/Until_Then/"  target="_blank" >Until Then</a>,
+                    <a href="https://store.steampowered.com/app/1422450/Deadlock/"  target="_blank" >Deadlock</a>
                 </p>
 
                 <div style="display: flex; gap: 100px; flex-wrap: wrap; margin: 20px 0;">
