@@ -15,14 +15,14 @@
             padding: 0;
         }
 
-        
+
 
         body {
             background-image: url("{{ asset('images/Needy.jpg') }}");
-            background-size: cover;         
-            background-position: center;    
-            background-repeat: no-repeat;    
-            background-attachment: fixed;   
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
 
            font-family: 'Noto Sans Thai', sans-serif;
             color: #f0e6fa;
@@ -31,8 +31,8 @@
 
         .container {
             max-width: 900px;
-            margin: 0 auto; 
-            min-height: 100vh; 
+            margin: 0 auto;
+            min-height: 100vh;
             display: flex;
             flex-direction: column;
             box-shadow: 0 0 25px rgba(0, 0, 0, 0.8);
@@ -48,7 +48,7 @@
             display: flex;
             flex: 1;
         }
-    
+
         main {
             flex: 1;
             background-color: #3e205c;
@@ -67,7 +67,7 @@
             margin-bottom: 12px;
             font-weight: 600;
             font-size: 30px;
-            
+
         }
 
         .subtitle {
@@ -90,24 +90,6 @@
         a:hover {
             color: #ffffff;
             text-decoration: none;
-        }
-
-        .secret{
-            color: #190a29;
-            text-decoration: none;
-            padding: 3px 8px;
-            border-radius: 6px;
-            margin-left: 8px;
-            cursor: default;
-            transition: all 0.3s ease;
-        }
-
-        .secret:hover {
-            background-color: #e667ff;
-            color: #190a29;
-            font-weight: 600;
-            cursor: pointer;
-            box-shadow: 0 0 12px #e667ff;
         }
 
         footer {
@@ -150,7 +132,7 @@
                 <div class="subtitle">คณะ วิทยาการสารสนเทศ สาขา วิศวกรรมซอฟต์แวร์</div>
 
                 <p>ปัจจุบัน อายุ 19 ปี เป็นนักศึกษาชั้นปีที่ 2 ปกติชอบเล่นเกมกับฟังเพลง </p>
-                <p>เกมที่ชอบ : 
+                <p>เกมที่ชอบ :
                     <a href="https://store.steampowered.com/app/1451940/NEEDY_STREAMER_OVERLOAD/" class="a" target="_blank" rel="noopener noreferrer">NSO</a> ,
                     <a href="https://store.steampowered.com/app/1262350/SIGNALIS/" class="a" target="_blank" rel="noopener noreferrer">SIGNALIS</a> ,
                     <a href="https://store.steampowered.com/app/1574820/Until_Then/" class="a" target="_blank" rel="noopener noreferrer">Until Then</a>,
@@ -168,8 +150,6 @@
 
         <footer>
             Burapha University | Software Engineering | 68160125
-
-            <a href="{{ url('https://drive.google.com/file/d/19697Ms5PIwtiwEHXk4RD-7xPr9dYGgpH/view?usp=sharing') }}" class="secret" target="_blank" rel="noopener noreferrer" >Purin</a>
         </footer>
     </div>
 
