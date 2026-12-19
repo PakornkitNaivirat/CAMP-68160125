@@ -133,7 +133,7 @@
             cursor: pointer;
         }
 
-        .option-group label {
+        .option-group{
             margin-right: 18px;
             cursor: pointer;
             display: inline-block;
